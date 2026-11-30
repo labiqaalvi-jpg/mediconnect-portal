@@ -8,10 +8,9 @@ MediConnect is a full-stack MERN (MongoDB, Express.js, React.js, Node.js) web ap
 
 ## 🚀 Live Deployment Links
 
-* **Frontend Application (Vercel):** `https://frontend-blue-seven-27.vercel.app`
-* **Backend API (Vercel):** `https://backend-neon-alpha-91.vercel.app`
-
-*(Note: Replace the placeholder URLs above with your live Vercel links after deployment.)*
+* **Frontend Application (Vercel):** [https://frontend-blue-seven-27.vercel.app](https://frontend-blue-seven-27.vercel.app)
+* **Backend API (Vercel):** [https://backend-neon-alpha-91.vercel.app](https://backend-neon-alpha-91.vercel.app)
+* **GitHub Repository:** [https://github.com](https://github.com)
 
 ---
 
@@ -95,23 +94,11 @@ mediconnect-portal/
 
 ---
 
-## ⚙️ Environment Variables
-
-Create a `.env` file inside the `/backend` directory (and configure these in Vercel Environment Variables):
-
-```env
-PORT=5000
-MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/mediconnect?retryWrites=true&w=majority
-JWT_SECRET=your_jwt_secret_key
-```
-
----
-
 ## 💻 Local Setup Instructions
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com.git
    cd mediconnect-portal
    ```
 
