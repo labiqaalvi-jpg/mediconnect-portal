@@ -10,7 +10,6 @@ MediConnect is a full-stack MERN (MongoDB, Express.js, React.js, Node.js) web ap
 
 * **Frontend Application (Vercel):** `https://frontend-blue-seven-27.vercel.app`
 * **Backend API (Vercel):** `https://backend-neon-alpha-91.vercel.app`
-* **API Health Check:** `https://vercel.app/api/appointments`
 
 *(Note: Replace the placeholder URLs above with your live Vercel links after deployment.)*
 
